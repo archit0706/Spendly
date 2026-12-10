@@ -556,6 +556,73 @@ a { color: inherit; text-decoration: none; }
     margin-bottom: 0.5rem;
 }
 
+/* ------------------------------------------------------------------ */
+/* Privacy page                                                            */
+/* ------------------------------------------------------------------ */
+
+.privacy-page {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.privacy-inner {
+    background: var(--paper-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+}
+
+.privacy-page h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2rem);
+    color: var(--ink);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.privacy-page h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.privacy-page p {
+    margin-bottom: 1rem;
+    color: var(--ink);
+}
+
+.privacy-page ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.privacy-page li {
+    margin-bottom: 0.5rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Terms page                                                            */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 900px) {
+    margin-bottom: 1rem;
+    color: var(--ink);
+}
+
+.terms-page ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.terms-page li {
+    margin-bottom: 0.5rem;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
     .hero {
