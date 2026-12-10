@@ -251,4 +251,13 @@
     .dashboard-preview {
         padding: 1rem;
     }
+
+    /* Modal responsive adjustments */
+    .modal-content {
+        max-width: 90%;
+    }
+
+    .video-container {
+        max-width: 100%;
+    }
 }
